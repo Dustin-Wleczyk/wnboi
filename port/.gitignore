@@ -1,0 +1,10 @@
+.gradle/
+.kotlin/
+/build/
+/common/build/
+/neoforge/build/
+/.local-maven/
+/run/
+.DS_Store
+*.log
+__pycache__/

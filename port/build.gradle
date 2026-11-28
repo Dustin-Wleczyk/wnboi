@@ -1,0 +1,41 @@
+plugins {
+    id 'net.neoforged.moddev' version '2.0.148' apply false
+}
+
+subprojects {
+    apply plugin: 'java-library'
+    apply plugin: 'net.neoforged.moddev'
+    group = 'com.samsthenerd.wnboi'
+    version = '0.0.4+26.3.1'
+    java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+    repositories { mavenCentral() }
+    tasks.withType(JavaCompile).configureEach {
+        options.debugOptions.debugLevel = 'source,lines'
+    }
+    tasks.withType(Jar).configureEach {
+        preserveFileTimestamps = false
+        reproducibleFileOrder = true
+    }
+}
+
+project(':common') {
+    neoForge { neoFormVersion = '26.3-1' }
+    repositories { maven { url = 'https://maven.fabricmc.net/' } }
+    dependencies { compileOnly('net.fabricmc:sponge-mixin:0.17.3+mixin.0.8.7') { transitive = false } }
+}
+
+project(':neoforge') {
+    evaluationDependsOn(':common')
+    neoForge { version = '26.3.0.98' }
+    dependencies { implementation project(':common') }
+    sourceSets.main.resources.srcDir project(':common').file('src/main/resources')
+    sourceSets.main.resources.exclude 'architectury.common.json', 'dynamickeybinds.accesswidener'
+    tasks.named('jar', Jar) {
+        archiveBaseName = 'wnboi-neoforge'
+        from project(':common').sourceSets.main.output.classesDirs
+        from(rootProject.file('LICENSES')) {
+            into "LICENSES"
+        }
+        duplicatesStrategy = DuplicatesStrategy.FAIL
+    }
+}

@@ -1,0 +1,14 @@
+{
+  "upstream": "https://github.com/SamsTheNerd/wnboi.git",
+  "upstream_pin": "ac85e4663979e70de37e157274304e9429294aff",
+  "target": {
+    "minecraft": "26.3",
+    "neoforge": "26.3.0.98",
+    "java": 25
+  },
+  "reference_rc3_sha256": "24accf5a2fdba517184b2a755767af0f2952edd0c7e2ee7057c721ef18e156fe",
+  "reference_rc3_jar": "wnboi-neoforge-0.0.4+26.3.1.dev.sha256-24accf5a2fdb.jar",
+  "upstream_original_notice_files": {},
+  "ported_build_root": "port",
+  "preserved_staging_readme": "2af562e0e9576a4f08338dbcc7eba832371646053d21128e47ade1c96ac8217e"
+}

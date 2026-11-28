@@ -1,3 +1,24 @@
+# WNBOI for NeoForge 26.3
+
+**Unofficial port for Minecraft 26.3, NeoForge 26.3.0.98 and Java 25.** All credit for the original project goes to its original owners, authors and credited contributors. [Original project](https://github.com/SamsTheNerd/wnboi) · [Pinned source and original notices](https://github.com/SamsTheNerd/wnboi/tree/ac85e4663979e70de37e157274304e9429294aff)
+
+Please do not open pull requests here. Send proposed upstream changes to the original project under its contribution rules. Report problems specific to this port in this fork’s issue tracker when enabled.
+
+## Build and install
+
+From a local checkout of the neoforge-26.3 branch, use a Java 25 JDK and the wrapper in port/. The first build downloads ordinary Gradle and NeoForge dependencies.
+
+```sh
+cd port
+./gradlew :neoforge:jar
+```
+
+In PowerShell, run `cd port` followed by `.\gradlew.bat :neoforge:jar`. The gameplay mod JAR is under `port/neoforge/build/libs/`. WNBOI has no additional required mods in its NeoForge loader descriptor. HexGloop is an optional consumer for its radial menu.
+
+The source checkout retains the original license files and credits. The gameplay JAR includes its project notice. [Port build notes](port/README.md) · [Build provenance](port/PORT-SOURCE.json)
+
+## Original upstream documentation
+
 # Why Not Be One Item (wnboi)
 
 A minecraft library mod for adding highly customizable wheel based context menus for forge and fabric. The name comes from the idea that this can be used to make bags or other multi-use items with the goal of reducing inventory clutter.
