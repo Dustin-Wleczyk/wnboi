@@ -17,7 +17,7 @@ side="BOTH"
 [[dependencies.wnboi]]
 modId="neoforge"
 type="required"
-versionRange="[26.3.0.98]"
+versionRange="[26.3.0.98,26.3.0.102]"
 side="BOTH"
 [[mixins]]
 config="wnboi.mixins.json"
