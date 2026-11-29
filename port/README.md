@@ -14,7 +14,7 @@ On Windows use `gradlew.bat :neoforge:jar`. The installable artifact is `neoforg
 
 ## Test in Minecraft
 
-The port requires Minecraft 26.3 and NeoForge 26.3.0.98. Put the gameplay JAR in a fresh profile’s `mods/` directory alongside its runtime dependencies. Use the same mod set on the dedicated server and connecting client when testing multiplayer.
+The port requires Minecraft 26.3 and supports NeoForge 26.3.0.98 through 26.3.0.102, inclusive. The source build targets NeoForge 26.3.0.98. Put the gameplay JAR in a fresh profile’s `mods/` directory alongside its runtime dependencies. Use the same mod set on the dedicated server and connecting client when testing multiplayer.
 
 ## Notices
 

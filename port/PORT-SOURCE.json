@@ -6,6 +6,7 @@
     "neoforge": "26.3.0.98",
     "java": 25
   },
+  "neoforge_compatibility": "[26.3.0.98,26.3.0.102]",
   "reference_rc3_sha256": "24accf5a2fdba517184b2a755767af0f2952edd0c7e2ee7057c721ef18e156fe",
   "reference_rc3_jar": "wnboi-neoforge-0.0.4+26.3.1.dev.sha256-24accf5a2fdb.jar",
   "upstream_original_notice_files": {},
